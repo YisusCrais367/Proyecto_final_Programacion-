@@ -1,0 +1,6 @@
+ST001|qwe|125463|asdq@gmail.com|123|Baja|asdqwe121e|Resuelta
+ST002|asd|123131|qweeq@gmail.com|asd|Alta|qwqe1eeqqweq|En proceso
+ST003|jotolon|676767|kk6769@gmail.com|313|Alta|kcomankkloscarlososisiois|Pendiente
+ST004|qweqw|456123|asdd@gmail.com|qw|Baja|asdqwedqewqasd|Resuelta
+ST005|qwewq|123654|asdq@gmail.com|qwewq|Baja|qewe1w1ews|En proceso
+ST006|asdadq|313241|qweqe@gmail.com|123231|Alta|qqwqeeqwew|Pendiente
